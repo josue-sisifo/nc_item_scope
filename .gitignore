@@ -1,0 +1,50 @@
+# Environment variables (contains database credentials)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Excel files (large data files)
+*.xlsx
+*.xls
+
+# CSV reports (generated files)
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
